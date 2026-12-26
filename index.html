@@ -200,7 +200,7 @@ var WEBHOOK = "https://script.google.com/macros/s/AKfycbxbdtH3LbWfvbRl1dBt3fXejg
 var LANGS = [
   ["ko","한국어"],   ["en","ENGLISH"],  ["es","ESPAÑOL"], ["ja","日本語"],
   ["zh","繁體中文"], ["fr","FRANÇAIS"], ["de","DEUTSCH"], ["it","ITALIANO"],
-  ["ar","العربية"],  ["he","עברית"]
+  ["ar","العربية"],  ["he","עברית"], ["nl","NEDERLANDS"]
 ];
 var RTL = { ar:1, he:1 };
 
@@ -555,6 +555,45 @@ ar:{
  genderOpts:["أنثى","ذكر","أخرى"],
  skintypeOpts:["دهنية (إفراز زائد، لمعان)","جافة (تقشر، شد، خشونة)","مختلطة (منطقة T دهنية، الخدود جافة)","حساسة (احمرار، تهيج)","عادية (متوازنة)"],
  concernOpts:["حب الشباب / خشونة الملمس","المسام المسدودة / الرؤوس السوداء","بشرة باهتة، غير موحدة","تصبغات / بقع داكنة","احمرار / تهيج","خطوط دقيقة / شيخوخة","فقدان النضارة","جفاف / نقص الترطيب","ترهل البشرة"]
+},
+nl:{
+ start:"Beginnen", back:"Terug", next:"Volgende", submit:"Versturen",
+ calmTitle:"Dit is geen test",
+ calm1:"Er zijn geen goede of foute antwoorden. Vertel gewoon wat u merkt.",
+ calm2:"Weet u het niet zeker, tik dan op <b>“Ik weet het niet”</b>. Wij kijken zelf naar uw huid.",
+ calm3:"Kies alles wat u stoort. Stoort niets u, ga dan gewoon verder.",
+ dk:"Ik weet het niet", none:"Geen hiervan",
+ qName:"Wat is uw naam?", qNameSub:"Schrijf alstublieft uw <b>volledige naam</b> — voor- en achternaam. In groepen lijken namen vaak op elkaar.", namePh:"Volledige naam",
+ qWhen:"Wanneer komt u?", whenToday:"Vandaag", whenTom:"Morgen", whenDay:"Over 2 dagen", whenPick:"Kies een datum",
+ qMail:"Wat is uw e-mailadres?",
+ qMailSub:"<b>Op dezelfde dag</b> als uw behandeling sturen we een advies op maat van uw huid naar dit adres.",
+ afterT:"Op de dag van uw behandeling sturen we dit alles naar uw e-mail",
+ aList:["Wat ons opviel aan uw huid vandaag","Uw thuisroutine — ochtend en avond, op volgorde","Producten die bij u passen en die u hier in Korea kunt kopen"],
+ trust:"Wij zijn <b>therapeuten die zijn opgeleid in huid en in ingrediënten</b>. U bent in goede handen — we kiezen alleen wat het beste is voor de huid die u vandaag heeft.", see:"Tot ziens op de dag van uw afspraak.",
+ mail1:"E-mailadres", mail2:"Typ het nog een keer",
+ mailOk:"De twee komen overeen", mailNo:"De twee komen niet overeen", mailBad:"Controleer het e-mailadres",
+ mailHint:"We vragen het twee keer, want één verkeerde letter betekent dat het advies nooit aankomt.",
+ qWho:"Kort iets over u", qWhoSub:"Sla gerust over wat u liever niet beantwoordt.",
+ lGender:"Geslacht", lAge:"Leeftijdsgroep",
+ qWash:"Hoe voelt uw gezicht ongeveer 30 minuten na het wassen?",
+ qWashSub:"Denk aan vanochtend, of aan gisteravond.",
+ washOpts:["Trekkerig en schilferig","Overal glanzend","Alleen glanzend op neus en voorhoofd","Wordt snel rood","Niets bijzonders"],
+ qCon:"Zit u de laatste tijd ergens mee?", qConSub:"Kies er zoveel u wilt, of tik op “Geen hiervan”.",
+ qAlg:"Allergieën of iets anders dat wij moeten weten?",
+ qAlgSub:"Allergie voor cosmetica, medicijnen, recente behandelingen, zwangerschap — alles mag.",
+ algNone:"Niets te melden", algPh:"bijv. parfumallergie / zwanger / gebruikt retinol",
+ qOk:"Nog één ding",
+ okBody:"Wat u invult gebruiken we <b>alleen om uw huid te verzorgen</b>. We delen het niet.",
+ okAgree:"Ja, ik ga akkoord",
+ saving:"Versturen…", savedT:"Hartelijk dank!",
+ savedB:"Alles is geregeld.<br>Noem op de dag zelf gewoon uw naam.",
+ idLabel:"Referentie", failT:"Versturen is niet gelukt",
+ failB:"Controleer uw verbinding en tik opnieuw.", retry:"Opnieuw versturen",
+ errName:"Vul alstublieft uw naam in", errMail:"Typ in beide vakken hetzelfde e-mailadres", errOk:"Vink het vakje aan",
+ ageOpts:["Onder 19","19-24","25-29","30-34","35-39","40-44","45-49","50-54","55+"],
+ genderOpts:["Vrouw","Man","Anders"],
+ skintypeOpts:["Vet (overmatig talg, glans)","Droog (schilfering, trekkerig, ruw)","Gemengd (vette T-zone, droge wangen)","Gevoelig (roodheid, irritatie)","Normaal (in balans)"],
+ concernOpts:["Acne / Puistjes / Oneffen structuur","Verstopte poriën / Mee-eters","Dof, ongelijkmatige teint","Pigmentvlekken / Donkere vlekken","Roodheid / Irritatie","Fijne lijntjes / Veroudering","Verlies van stevigheid","Droogheid / Vochttekort","Verslapping"]
 },
 he:{
  start:"להתחיל", back:"חזרה", next:"הבא", submit:"שליחה",
